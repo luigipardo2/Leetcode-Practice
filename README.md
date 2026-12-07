@@ -9,6 +9,7 @@ written explanations of my approach.
 - [2. Contains Duplicate](problems/0217-contains-duplicate/)
 - [3. Valid Anagram](problems/0242-valid-anagram/)
 - [4. Valid Palindrome](problems/0125-valid-palindrome/)
+- [5. Best Time To Buy And Sell Stock](problems/0121-best-time-to-buy-and-sell-stock/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
