@@ -16,7 +16,13 @@ elements, in any order. The answer is guaranteed to be unique.
 My code counts the frequency of each number, sorts the numbers by count from highest
 to lowest, and lastly retrns the first k numbers.
 
+## (Version 2, O(n))
+
+My code now uses bucket sort. Each bucket index is a count and the bucket holds the 
+numbers that appear that many times. The code then starts adding numbers into 
+result and returns it once it has k numbers.
+
 ## Complexity
 
-- **Time:** O(n log n)
+- **Time:** O(n)
 - **Space:** O(n)
