@@ -1,7 +1,9 @@
 # 217. Contains Duplicate
 
 **Difficulty:** Easy
+
 **Link:** https://leetcode.com/problems/contains-duplicate/
+
 **Topics:** Array, Hash Table, Sorting
 
 ## Problem

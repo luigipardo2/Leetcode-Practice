@@ -1,7 +1,9 @@
 # 242. Valid Anagram
 
 **Difficulty:** Easy
+
 **Link:** https://leetcode.com/problems/valid-anagram/
+
 **Topics:** Hash Table, String, Sorting
 
 ## Problem

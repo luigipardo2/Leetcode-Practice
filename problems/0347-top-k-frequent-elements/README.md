@@ -1,7 +1,9 @@
 # 347. Top K Frequent Elements
 
 **Difficulty:** Medium
+
 **Link:** https://leetcode.com/problems/top-k-frequent-elements/
+
 **Topics:** Array, Hash Table, Sorting, Heap (Priority Queue), Bucket Sort, Counting
 
 ## Problem

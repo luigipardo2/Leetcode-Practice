@@ -1,7 +1,9 @@
 # 125. Valid Palindrome
 
 **Difficulty:** Easy
+
 **Link:** https://leetcode.com/problems/valid-palindrome/
+
 **Topics:** Two Pointers, String
 
 ## Problem

@@ -1,7 +1,9 @@
 # 49. Group Anagrams
 
 **Difficulty:** Medium
+
 **Link:** https://leetcode.com/problems/group-anagrams/
+
 **Topics:** Array, Hash Table, String, Sorting
 
 ## Problem
