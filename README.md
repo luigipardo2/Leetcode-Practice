@@ -12,6 +12,7 @@ written explanations of my approach.
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
 - [2. Top K Frequent Elements](problems/0347-top-k-frequent-elements/)
+- [3. Product Of Array Except Self](problems/0238-product-of-array-except-self/)
 
 ### Hard
 
