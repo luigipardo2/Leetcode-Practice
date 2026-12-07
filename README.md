@@ -3,7 +3,13 @@ My Leetcode solutions in python. Each problem has its own folder with
 written explanations of my approach.
 
 ## Problems So Far
-1. [Two Sum](problems/0001-two-sum/) (Easy)
+
+### Easy
+- [1. Two Sum](problems/0001-two-sum/)
+
+### Medium
+
+### Hard
 
 ## Structure
 Each problem has its own folder:
