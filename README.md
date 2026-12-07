@@ -10,7 +10,7 @@ written explanations of my approach.
 - [3. Valid Anagram](problems/0242-valid-anagram/)
 
 ### Medium
--[1. Group Anagrams](problems/0049-group-anagrams/)
+- [1. Group Anagrams](problems/0049-group-anagrams/)
 
 ### Hard
 
