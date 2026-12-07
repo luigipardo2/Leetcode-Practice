@@ -2,14 +2,21 @@ from typing import List
 
 class Solution:
     def productExceptSelf(self, nums: List[int]) -> List[int]:
-        result = []
-        for i in range(len(nums)):
-            product = 1
-            for j in range(len(nums)):
-                if j != i:
-                    product *= nums[j]
-            result.append(product)
-        return result
+        n = len(nums)
+
+        left = [1] * n
+        for i in range(1, n):
+            left[i] = left[i - 1] * nums[i - 1]
+
+        right = [1] * n
+        for i in range(n - 2, -1, -1):
+            right[i] = right[i + 1] * nums[i + 1]
+
+        answer = []
+        for i in range(n):
+            answer.append(left[i] * right[i])
+        return answer
+        
 
             
 
