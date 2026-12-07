@@ -2,10 +2,13 @@ from typing import List
 
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
+        seen = {}
         for i, num in enumerate(nums):
-            number = target-num
-            if number in nums[i+1:]:
-                return [i, nums.index(number, i+1)]
+            number = target - num
+            if number in seen:
+                return [seen[number], i]
+            else:
+                seen[num] = i
 
 # Quick local test
 if __name__ == "__main__":
