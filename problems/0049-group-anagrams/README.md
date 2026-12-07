@@ -17,7 +17,12 @@ Anagrams contains the same letters, so sorting the letters of the words gives
 the same results for each anagram. I then used the sorted string as the key
 for a dictionary to group the words.
 
+## (Version 2, O(n * k))
+
+Instead of using sorted(), my code used Counter and uses the counts as the key 
+for the dictionary. Frozenset turns Counter(word).items() into a hashable key.
+
 ## Complexity
 
-- **Time:** O(n * k log k)
+- **Time:** O(n * k)
 - **Space:** O(n * k)

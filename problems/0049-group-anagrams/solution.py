@@ -1,19 +1,16 @@
 from typing import List
+from collections import Counter
 
 class Solution:
     def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
-        result = []
         anagrams = {}
         for word in strs:
-            key = "".join(sorted(word))
+            key = frozenset(Counter(word).items())
             if key in anagrams:
                 anagrams[key].append(word)
             else:
-                new_list = []
-                new_list.append(word)
-                anagrams[key] = new_list
-        for value in anagrams.values():
-            result.append(value)
+                anagrams[key] = [word]
+        return list(anagrams.values())
         return result
             
 
