@@ -11,6 +11,7 @@ written explanations of my approach.
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
+- [2. Top K Frequent Elements](problems/0347-top-k-frequent-elements/)
 
 ### Hard
 
