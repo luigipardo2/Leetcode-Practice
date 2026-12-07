@@ -6,6 +6,7 @@ written explanations of my approach.
 
 ### Easy
 - [1. Two Sum](problems/0001-two-sum/)
+- [2. Contains Duplicate](problems/0217-contains-duplicate/)
 
 ### Medium
 
