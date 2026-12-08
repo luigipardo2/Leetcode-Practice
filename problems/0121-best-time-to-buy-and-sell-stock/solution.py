@@ -3,11 +3,15 @@ from typing import List
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
         profit = 0
-        for i in range(len(prices)):
-            for j in range(i + 1, len(prices)):
-                if prices[j] - prices[i] > profit:
-                    profit = prices[j] - prices[i]
-        return profit        
+        cheapest = prices[0]
+        for price in prices:
+            if price - cheapest > profit:
+                profit = price - cheapest
+            if cheapest > price:
+                cheapest = price
+        return profit
+
+            
                 
         
             
