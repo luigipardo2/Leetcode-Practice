@@ -1,5 +1,5 @@
-## Leetcode-Practice
-My Leetcode solutions in python. Each problem has its own folder with 
+## LeetCode-Practice
+My Leetcode solutions in Python. Each problem has its own folder with 
 written explanations of my approach.
 
 ## Problems So Far
