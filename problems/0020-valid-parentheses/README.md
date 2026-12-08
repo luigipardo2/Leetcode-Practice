@@ -24,6 +24,11 @@ bracker:
 - otherwise, pops the opener and that pair is matched.
 At the end of my code, the function only returns True if the stack is empty.
 
+## (Version 2, O(n))
+
+Same stack approach but the if/elif chain is replaced with a dictionary. Although the
+complexities did not improve, its a much cleaner approach.
+
 ## Complexity
 
 - **Time:** O(n)

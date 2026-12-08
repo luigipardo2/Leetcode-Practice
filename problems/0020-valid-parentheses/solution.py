@@ -1,22 +1,16 @@
 class Solution:
     def isValid(self, s: str) -> bool:
         stack = []
+        pairs = {")": "(", "]": "[", "}": "{"}
+
         for c in s:
-            if c in "{([":
-                stack.append(c)
-            else:
-                if len(stack) == 0:
+            if c in pairs.keys():
+                if len(stack)==0 or stack[-1] != pairs[c]:
                     return False
-                if c == "]":
-                    if stack[-1] != "[":
-                        return False
-                elif c == "}":
-                    if stack[-1] != "{":
-                        return False
-                elif c == ")":
-                    if stack[-1] != "(":
-                        return False
-                stack.pop()
+                else:
+                    stack.pop()
+            else:
+                stack.append(c)
         return len(stack) == 0
             
             
