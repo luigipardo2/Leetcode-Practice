@@ -10,6 +10,7 @@ written explanations of my approach.
 - [3. Valid Anagram](problems/0242-valid-anagram/)
 - [4. Valid Palindrome](problems/0125-valid-palindrome/)
 - [5. Best Time To Buy And Sell Stock](problems/0121-best-time-to-buy-and-sell-stock/)
+- [6. Valid Parentheses](problems/0020-valid-parentheses/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
