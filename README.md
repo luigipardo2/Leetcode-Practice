@@ -19,6 +19,7 @@ written explanations of my approach.
 - [3. Product Of Array Except Self](problems/0238-product-of-array-except-self/)
 - [4. Two Sum II - Input Array Is Sorted](problems/0167-two-sum-ii-input-array-is-sorted/)
 - [5. Container With Most Water](problems/0011-container-with-most-water/)
+- [6. Valid Sudoku](problems/0036-valid-sudoku/)
 
 ### Hard
 
