@@ -20,6 +20,7 @@ written explanations of my approach.
 - [4. Two Sum II - Input Array Is Sorted](problems/0167-two-sum-ii-input-array-is-sorted/)
 - [5. Container With Most Water](problems/0011-container-with-most-water/)
 - [6. Valid Sudoku](problems/0036-valid-sudoku/)
+- [7. Spiral Matrix](problems/0054-spiral-matrix/)
 
 ### Hard
 
