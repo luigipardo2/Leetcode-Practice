@@ -25,6 +25,13 @@ the boxes, I used 2 loops to pick the box, essentialy 0-2 for the x axis and 0-2
 for the y, and then went through its cells with range(br * 3, br * 3 + 3) and
 range(bc * 3, bc * 3 + 3). If no repeats are found, my code returns True.
 
+## (Version 2, O(1))
+
+For my approach, all 3 rules are checked at the same time, visiting each cell
+only once. My code keeps 9 sets each for rows, columns, and boxes. For each cell,
+my code finds its box. If the digit is in any set already, returns False. Lastly, 
+the digit is added to all 3 sets.
+
 ## Complexity
 
 Complexity is due to the board always being 9 x 9 in a sudoku.

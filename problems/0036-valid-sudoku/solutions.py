@@ -2,37 +2,23 @@ from typing import List
 
 class Solution:
     def isValidSudoku(self, board: List[List[str]]) -> bool:
-        for row in board:
-            seen = set()
-            for cell in row:
-                if cell == ".":
-                    continue
-                if cell in seen:
-                    return False
-                seen.add(cell)
+        rows = [set() for _ in range(9)]
+        cols = [set() for _ in range(9)]
+        boxes = [set() for _ in range(9)]
 
-        for c in range(9):
-            seen = set()
-            for r in range(9):
+        for r in range(9):
+            for c in range(9):
                 cell = board[r][c]
                 if cell == ".":
                     continue
-                if cell in seen:
+                box = (r // 3) * 3 + (c // 3)
+                if cell in rows[r] or cell in cols[c] or cell in boxes[box]:
                     return False
-                seen.add(cell)
-
-        for br in range(3):
-            for bc in range(3):
-                seen = set()
-                for r in range(br * 3, br * 3 + 3):
-                    for c in range(bc * 3, bc * 3 + 3):
-                        cell = board[r][c]
-                        if cell == ".":
-                            continue
-                        if cell in seen:
-                            return False
-                        seen.add(cell)
-        return True 
+                rows[r].add(cell)
+                cols[c].add(cell)
+                boxes[box].add(cell)
+        return True
+         
         
         
         
