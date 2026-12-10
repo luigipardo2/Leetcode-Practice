@@ -23,6 +23,7 @@ written explanations of my approach.
 - [6. Valid Sudoku](problems/0036-valid-sudoku/)
 - [7. Spiral Matrix](problems/0054-spiral-matrix/)
 - [8. Number Of Islands](problems/0200-number-of-islands/)
+- [9. Max Area Of Island](problems/0695-max-area-of-island/)
 
 ### Hard
 
