@@ -22,6 +22,7 @@ written explanations of my approach.
 - [5. Container With Most Water](problems/0011-container-with-most-water/)
 - [6. Valid Sudoku](problems/0036-valid-sudoku/)
 - [7. Spiral Matrix](problems/0054-spiral-matrix/)
+- [8. Number Of Islands](problems/0200-number-of-islands/)
 
 ### Hard
 
