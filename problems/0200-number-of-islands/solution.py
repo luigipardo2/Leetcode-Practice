@@ -5,20 +5,25 @@ class Solution:
         island_count = 0
         marked = set()
 
-        def dfs(r, c):
-            if r < 0 or r >= len(grid) or c < 0 or c >= len(grid[0]):
-                return
-            if grid[r][c] != "1":
-                return
-            if (r, c) in marked:
-                return
-            
-            marked.add((r, c))
+        def dfs(start_r, start_c):
+            stack = [(start_r, start_c)]
 
-            dfs(r + 1, c)
-            dfs(r - 1, c)
-            dfs(r, c + 1)
-            dfs(r, c - 1)
+            while stack:
+                r, c = stack.pop()
+
+                if r < 0 or r >= len(grid) or c < 0 or c >= len(grid[0]):
+                    continue
+                if grid[r][c] != "1":
+                    continue
+                if (r, c) in marked:
+                    continue
+
+                marked.add((r, c))
+
+                stack.append((r + 1, c))
+                stack.append((r - 1, c))
+                stack.append((r, c + 1))
+                stack.append((r, c - 1))
 
         for r in range(len(grid)):
             for c in range(len(grid[0])):
