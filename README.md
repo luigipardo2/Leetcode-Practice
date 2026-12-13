@@ -13,6 +13,7 @@ written explanations of my approach.
 - [6. Valid Parentheses](problems/0020-valid-parentheses/)
 - [7. Binary Search](problems/0704-binary-search/)
 - [8. Flood Fill](problems/0733-flood-fill/)
+- [9. Longest Common Prefix](problems/0014-longest-common-prefix/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
