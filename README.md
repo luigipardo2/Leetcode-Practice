@@ -18,6 +18,7 @@ written explanations of my approach.
 - [11. Roman To Integer](problems/0013-roman-to-integer/)
 - [12. Running Sum Of 1D Array](problems/1480-running-sum-of-1d-array/)
 - [13. Richest Customer Wealth](problems/1672-richest-customer-wealth/)
+- [14. Fizz Buzz](problems/0412-fizz-buzz/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
