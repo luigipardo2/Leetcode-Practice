@@ -4,14 +4,14 @@ class Solution:
     def rotate(self, matrix: List[List[int]]) -> None:
         """Modify matrix in place. Don't return anything."""
         n = len(matrix)
-        rotated = []
+        for r in range(n):
+            for c in range(r + 1, n):
+                matrix[r][c], matrix[c][r] = matrix[c][r], matrix[r][c]
+        for row in matrix:
+            row.reverse()
+        
 
-        for c in range(n):
-            new_row = []
-            for r in range(n - 1, -1, -1):
-                new_row.append(matrix[r][c])
-            rotated.append(new_row)
-        matrix[:] = rotated
+        
 
 
 

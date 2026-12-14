@@ -24,7 +24,13 @@ matrix[:] = rotated is necessary because it actually replaced the original
 list, matrix = rotated would just point to the new list and wouldn't actually
 edit the contents of the original.
 
+## (Version 2, O(n^2))
+
+My aproach for version 2 is rotate the matrix without a second matrix, simply
+with a transpose and then reversing each row. This ends up having a space
+complexity of O(1) instead of O(n^2).
+
 ## Complexity
 
 - **Time:** O(n^2)
-- **Space:** O(n^2)
+- **Space:** O(1)
