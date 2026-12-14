@@ -17,6 +17,7 @@ written explanations of my approach.
 - [10. Pascals Triangle](problems/0118-pascals-triangle/)
 - [11. Roman To Integer](problems/0013-roman-to-integer/)
 - [12. Running Sum Of 1D Array](problems/1480-running-sum-of-1d-array/)
+- [13. Richest Customer Wealth](problems/1672-richest-customer-wealth/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
