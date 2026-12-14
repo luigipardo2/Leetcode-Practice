@@ -20,6 +20,7 @@ written explanations of my approach.
 - [13. Richest Customer Wealth](problems/1672-richest-customer-wealth/)
 - [14. Fizz Buzz](problems/0412-fizz-buzz/)
 - [15. Reverse String](problems/0344-reverse-string/)
+- [16. Length Of Last Word](problems/0058-length-of-last-word/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
