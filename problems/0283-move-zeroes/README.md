@@ -21,7 +21,15 @@ a new list. For each saved index, that index is popped and count is incremented
 by 1, mainly because now the indexes are changing by 1, so the next pop will be
 at the index minus the count to account for the shift of the list indexes.
 
+## (Version 2, O(n))
+
+My second version uses a pointer called write that marks the next spot where a
+non zero number should be put. This way, all non zero numbers get written at the
+start of the list. Then, from write, we add all of the zeroes until the end of the
+list. Writing over the pointer is safe due to i being ahead of write, thus numbers
+are read before they are overwritten. 
+
 ## Complexity
 
-- **Time:** O(n^2)
-- **Space:** O(n)
+- **Time:** O(n)
+- **Space:** O(1)

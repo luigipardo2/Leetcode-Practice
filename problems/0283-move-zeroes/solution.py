@@ -3,15 +3,18 @@ from typing import List
 class Solution:
     def moveZeroes(self, nums: List[int]) -> None:
         """Modify nums in place. Don't return anything."""
-        to_pop = []
-        count = 0
+        write = 0
+        
         for i in range(len(nums)):
-            if nums[i] == 0:
-                to_pop.append(i)
-        for idx in to_pop:
-            nums.pop(idx - count)
-            nums.append(0)
-            count += 1
+            if nums[i] != 0:
+                nums[write] = nums[i]
+                write += 1
+        for i in range(write, len(nums)):
+            nums[i] = 0
+
+            
+
+
 
             
 
