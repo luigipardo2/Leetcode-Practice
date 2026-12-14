@@ -14,6 +14,7 @@ written explanations of my approach.
 - [7. Binary Search](problems/0704-binary-search/)
 - [8. Flood Fill](problems/0733-flood-fill/)
 - [9. Longest Common Prefix](problems/0014-longest-common-prefix/)
+- [10. Pascals Triangle](problems/0118-pascals-triangle/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
