@@ -20,8 +20,14 @@ I start with an empty result and append a 0 at the given index. Then, my code
 iterates through nums up until the index and adds them. It is then added to that
 zero. After going through all of nums, the result is returned.
 
+## (Version 2, O(n))
+
+This version adds the previous sum to the new number introduced by the index and
+appends it to the result. The Time complexity is O(n) due to only one for loop
+being used instead of 2 like in version 1. Index 0 is handled as a special
+case.
 
 ## Complexity
 
-- **Time:** O(n^2)
+- **Time:** O(n)
 - **Space:** O(n)
