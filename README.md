@@ -22,6 +22,7 @@ written explanations of my approach.
 - [15. Reverse String](problems/0344-reverse-string/)
 - [16. Length Of Last Word](problems/0058-length-of-last-word/)
 - [17. Move Zeroes](problems/0283-move-zeroes/)
+- [18. Remove Duplicates From Sorted Array](problems/0026-remove-duplicates-from-sorted-array/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
