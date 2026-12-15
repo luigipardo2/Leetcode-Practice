@@ -25,6 +25,7 @@ written explanations of my approach.
 - [18. Remove Duplicates From Sorted Array](problems/0026-remove-duplicates-from-sorted-array/)
 - [19. First Unique Character In A String](problems/0387-first-unique-character-in-a-string/)
 - [20. Palindrome Number](problems/0009-palindrome-number/)
+- [21. Merge Sorted Array](problems/0088-merge-sorted-array/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
