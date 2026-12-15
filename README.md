@@ -27,6 +27,7 @@ written explanations of my approach.
 - [20. Palindrome Number](problems/0009-palindrome-number/)
 - [21. Merge Sorted Array](problems/0088-merge-sorted-array/)
 - [22. Fibonacci Number](problems/0509-fibonacci-number/)
+- [23. Power Of Two](problems/0231-power-of-two/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
