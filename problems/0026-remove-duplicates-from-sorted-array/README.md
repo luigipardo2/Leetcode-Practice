@@ -21,6 +21,14 @@ My code uses a write pointer and a seen set to remove duplicates and move all
 unique numbers to the start of the array. The write pointer also keeps track 
 of the number of unique numbers.
 
+## (Version 2, O(1) space)
+
+My new approach removes the set and relies on the pointer to make the initial
+comparison. For each index, we check if the number has already been seen by 
+comparing it to nums[k-1], which is the last duplicate before the next unique
+number. nums[k] = nums[i] then writes the unique number at the duplicate number's
+index.
+
 ## Complexity
 
 - **Time:** O(n)
