@@ -24,6 +24,7 @@ written explanations of my approach.
 - [17. Move Zeroes](problems/0283-move-zeroes/)
 - [18. Remove Duplicates From Sorted Array](problems/0026-remove-duplicates-from-sorted-array/)
 - [19. First Unique Character In A String](problems/0387-first-unique-character-in-a-string/)
+- [20. Palindrome Number](problems/0009-palindrome-number/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
