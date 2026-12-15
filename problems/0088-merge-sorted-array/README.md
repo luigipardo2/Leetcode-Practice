@@ -26,7 +26,15 @@ nums2, nums2[write] is inserted at i, write is incremented by one and a
 placeholder 0 is popped. If i reaches the placeholders, every last nums2 left
 is inserted and the placeholders are popped.
 
+## (Version 2, O(m + n))
+
+Fill nums1 from the end, where the placeholders are, always placing the largest
+remaining number. i starts at the last real number in nums1, j at the last
+number in nums2, and k at the last slot of nums 1. While nums2 still has
+numbers, compare nums1[i] to nums2[j]. Write the bigger one into nums1[k], then
+move that lists pointer back. Lastly, move k back after every write.
+
 ## Complexity
 
-- **Time:** O((m + n)^2)
+- **Time:** O((m + n))
 - **Space:** O(1)
