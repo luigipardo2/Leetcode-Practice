@@ -19,7 +19,13 @@ return `F(n)`.
 My approach uses recursion that matches the definition with a base case of n<=1
 returning n.
 
+## (Version 2, O(n))
+
+My approach builds the answer from the bottom up instead of recalculating, storing
+each fibonacci number in a dictionary as they are calculated. When my code reaches
+the fibonacci number for n, it returns it.
+
 ## Complexity
 
-- **Time:** O(2^n)
+- **Time:** O(n)
 - **Space:** O(n)
