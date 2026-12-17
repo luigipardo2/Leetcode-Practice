@@ -31,6 +31,7 @@ written explanations of my approach.
 - [24. Climbing Stairs](problems/0070-climbing-stairs/)
 - [25. Number Of Steps To Reduce A Number To Zero](problems/1342-number-of-steps-to-reduce-a-number-to-zero/)
 - [26. N-th Tribonacci Number](problems/1137-n-th-tribonacci-number/)
+- [27. Add Digits](problems/0258-add-digits/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
