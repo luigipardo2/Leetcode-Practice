@@ -29,6 +29,7 @@ written explanations of my approach.
 - [22. Fibonacci Number](problems/0509-fibonacci-number/)
 - [23. Power Of Two](problems/0231-power-of-two/)
 - [24. Climbing Stairs](problems/0070-climbing-stairs/)
+- [25. Number Of Steps To Reduce A Number To Zero](problems/1342-number-of-steps-to-reduce-a-number-to-zero/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
