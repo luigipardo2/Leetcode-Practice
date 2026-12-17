@@ -32,6 +32,7 @@ written explanations of my approach.
 - [25. Number Of Steps To Reduce A Number To Zero](problems/1342-number-of-steps-to-reduce-a-number-to-zero/)
 - [26. N-th Tribonacci Number](problems/1137-n-th-tribonacci-number/)
 - [27. Add Digits](problems/0258-add-digits/)
+- [28. Power Of Three](problems/0326-power-of-three/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
