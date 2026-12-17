@@ -28,6 +28,7 @@ written explanations of my approach.
 - [21. Merge Sorted Array](problems/0088-merge-sorted-array/)
 - [22. Fibonacci Number](problems/0509-fibonacci-number/)
 - [23. Power Of Two](problems/0231-power-of-two/)
+- [24. Climbing Stairs](problems/0070-climbing-stairs/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
