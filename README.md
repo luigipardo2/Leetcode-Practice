@@ -33,6 +33,7 @@ written explanations of my approach.
 - [26. N-th Tribonacci Number](problems/1137-n-th-tribonacci-number/)
 - [27. Add Digits](problems/0258-add-digits/)
 - [28. Power Of Three](problems/0326-power-of-three/)
+- [29. Sum Of All Subset XOR Totals](problems/1863-sum-of-all-subset-xor-totals/)
 
 ### Medium
 - [1. Group Anagrams](problems/0049-group-anagrams/)
