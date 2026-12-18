@@ -46,6 +46,7 @@ written explanations of my approach.
 - [9. Max Area Of Island](problems/0695-max-area-of-island/)
 - [10 Rotate Image](problems/0048-rotate-image/)
 - [11. Integer To Roman](problems/0012-integer-to-roman/)
+- [12. Powx N](problems/0050-powx-n/)
 
 ### Hard
 
